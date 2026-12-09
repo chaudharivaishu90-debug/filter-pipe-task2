@@ -1,0 +1,197 @@
+
+/* Fashionista Header */
+.mysite {
+  background-color: #2C2438;
+  color: #F8E7D1;
+  padding: 12px;
+  text-align: center;
+}
+
+.mysite h1 {
+  color: #E8B4B8;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.mysite p {
+  color: #FFFFFF;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+/* Sale Banner */
+.sale-banner {
+  background: linear-gradient(90deg, #8E2455, #D94F87, #8E2455);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 0;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sale-banner h2 {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.sale-banner p {
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.sale-banner h4 {
+  font-size: 17px;
+  font-weight: bold;
+  color: #FFE5A3;
+  margin-bottom: 0;
+}
+
+/* Product Cards */
+.card {
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(44, 36, 56, 0.15);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(44, 36, 56, 0.25);
+}
+
+/* All Images Same Size */
+.card img {
+  width: 100% !important;
+  height: 350px !important;
+  min-height: 350px !important;
+  max-height: 350px !important;
+  object-fit: cover !important;
+  object-position: center;
+  display: block;
+}
+
+/* Card Content */
+.card-body {
+  min-height: 180px;
+  padding: 15px;
+}
+
+.card-title {
+  color: #2C2438;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.card-body p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Card Footer */
+.card-footer {
+  background-color: #F8E7D1;
+  border: none;
+  padding: 12px;
+  text-align: center;
+}
+
+/* Buy Button */
+.card-footer .btn {
+  background-color: #2C2438;
+  color: white;
+  border-radius: 20px;
+  padding: 7px 25px;
+  border: none;
+}
+
+.card-footer .btn:hover {
+  background-color: #E8B4B8;
+  color: #2C2438;
+}
+
+/* Background */
+.mycard {
+  background-color: #EDE5F2;
+  padding-bottom: 30px;
+}
+
+/* Product Name and Rating */
+.product-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2C2438;
+}
+
+.rating {
+  color: #e69b00;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Price Section */
+.price-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.old-price {
+  color: gray;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.offer-price {
+  color: #2C2438;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.discount {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 9px;
+  background-color: #fce4ec;
+  color: #c2185b;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .mysite h1 {
+    font-size: 26px;
+  }
+
+  .sale-banner h2 {
+    font-size: 18px;
+  }
+
+  .sale-banner p {
+    font-size: 12px;
+  }
+
+  .sale-banner h4 {
+    font-size: 15px;
+  }
+
+  .card img {
+    height: 280px !important;
+    min-height: 280px !important;
+    max-height: 280px !important;
+  }
+}
